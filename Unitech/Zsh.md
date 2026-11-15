@@ -13,9 +13,14 @@ banner_icon: 💤
 
 - 🧪 Features
 	- [[Path modifiers]]
+	- [[Brace expansion]]
+
+- 📒 Internal variables
+	- [[LINES]] & [[COLUMNS]]
 
 - 🔩 Builtins
 	- [[autoload]]
+	- [[print]]
 	- [[zstyle]]
 	- [[zparseopts]]
 

@@ -1,6 +1,6 @@
 The `export` is a [[Bash]] builtin used to pass local variables to child [[processes]], making them available as [[environment variables]].
 
- Variables that haven't been exported are only available in the current [[shell]] session and aren't inherited by child processes.
+Variables that haven't been exported are only available in the current [[shell]] session and aren't inherited by subshells.
 
 ## 🚛 Usage
 
@@ -25,4 +25,10 @@ export -f func
 Exported variables usually don't need to be explicitly [[unset]] in script files, since they disappear when the script's process terminates.
 
 However, when a script is [[Source|sourced]] from an [[Shell types|interactive shell]], its variables become a part of the shell's environment and may persist after execution.
-In this case, use `unset` command to remove them.
+In this case, use `unset` command to remove them:
+
+```bash
+plugin="./plugin.sh"
+# ... do some work ...
+unset plugin
+```

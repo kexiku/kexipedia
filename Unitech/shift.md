@@ -1,14 +1,27 @@
-The `shift` command is a [[Bash]] builtin that moves the command-line arguments to the left.
+The `shift` command is a [[Bash]] builtin that removes the first [[Positional parameters|positional parameter]] and moves all other ones to the left:
 
-It's useful for argument iterations when multiple **option**-**value** pairs need to be processed.
+- `$2` becomes `$1`
+- `$3` becomes `$2`
+- And so on
 
-## 📜 Syntax
+It's useful for argument iterations when multiple "option"-"value" pairs need to be processed.
+
+## 🛹 Usage
+
+The `shift` command is useful for processing arguments one at a time:
 
 ```bash
-shift N
+while [ $# -gt 0 ]; do
+    echo "Processing: $1"
+    shift
+done
 ```
 
-Where `N` is the number of positions by which you want to shift arguments.
+You can also use `shift` to move multiple parameters at a time:
+
+```bash
+shift 3 # Move all arguments 3 positions to the left
+```
 
 
 
@@ -18,3 +31,4 @@ Where `N` is the number of positions by which you want to shift arguments.
 
 <small>Sources:</small>
 <small>• https://www.geeksforgeeks.org/linux-unix/shift-command-in-linux-with-examples</small>
+<small>• https://linuxize.com/post/bash-positional-parameters</small>

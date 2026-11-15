@@ -7,6 +7,7 @@ banner_y: 60.0%
 banner_icon: 🌳
 ---
 - 🌱 Basics
+	- [[Repository]]
 	- [[Git config]]
 	- [[Gitignore]]
 
@@ -14,3 +15,7 @@ banner_icon: 🌳
 	- [[Adding & commiting]]
 	- [[Branching]]
 	- [[Stashing]]
+	- [[git log]]
+
+- 🍏 Advanced
+	- [[History rewriting]]

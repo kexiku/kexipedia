@@ -16,12 +16,33 @@ git commit -m "<message>"
 
 ```bash
 git commit --amend
+
+# If you don't need to edit the commit message:
+git commit --amend --no-edit
 ```
 
 - DIscard changes in working directory to the last commit:
 
 ```bash
 git reset --hard HEAD
+```
+
+- Show commit history:
+
+```bash
+git log
+
+# For more detailed info
+git log --pretty=fuller
+```
+
+- See changes made in last commit:
+
+```bash
+git show
+
+# To see only the changed file names:
+git show --name-only
 ```
 
 

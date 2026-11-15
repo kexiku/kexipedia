@@ -75,8 +75,9 @@ banner_y: 22.0%
 	- [[ISO9660]]
 
 - 🪽 Tools
-	- [[df]]
 	- [[dd]]
+	- [[df]]
+	- [[du]]
 
 - ⚱️ Databases
 	- [[MongoDB]]
@@ -118,7 +119,7 @@ banner_y: 22.0%
 	- [[Flatpak]]
 
 - 🎈 Dev
-	- [[Git]]
+	- [[Git]] ✦
 	- [[VS Code]]
 
 # 🦇 Terminal
@@ -154,6 +155,7 @@ banner_y: 22.0%
 	- [[cut]]
 	- [[sed]]
 	- [[mktemp]]
+	- [[dircolors]]
 	- [[dirname]]
 	- [[basename]]
 	- [[realpath]]

@@ -4,7 +4,7 @@ Beyond simple evaluation (like `$var` or `${var}`), the `${...}` syntax unlocks 
 
 Using the native parameter expansion is significantly faster than piping to external commands like `sed` because it runs inside the current Bash [[Processes|process]] without spawning a subprocess.
 
-## 💲 Common operations
+## 💲 Usage
 
 - Evaluate to `default` if `$var` is unset or empty:
 
@@ -84,6 +84,15 @@ ${path%/*}
 ```bash
 ${path##*/}
 ```
+
+> [!tip]
+> Use `$0` [[Positional parameters|positional parameter]] to resolve the path dynamically:
+> 
+> ```bash
+> ${0%/*} # Get dirname
+> ${0##*/} # Get basename
+> ```
+
 
 
 
