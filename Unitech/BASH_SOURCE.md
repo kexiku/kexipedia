@@ -2,6 +2,8 @@
 
 Unlike the [[Zero|$0]] variable, which always points to the initial [[Processes|process]] name, `${BASH_SOURCE[0]}` evaluates to the path of the currently executed script, regardless of whether the file was run directly or [[Source|sourced]].
 
-Thus, the [[Zero|$0]] variable in a sourced `script.sh` file will contain the current [[shell]] executable name (e.g. `/bin/bash`), while the value of `${BASH_SOURCE[0]}` will always be `script.sh`.
+For example, the [[Zero|$0]] variable in a sourced `script.sh` file will contain the current [[shell]] executable name (e.g. `/bin/bash`), while the value of `${BASH_SOURCE[0]}` will match the exact script name (`script.sh`).
 
-It's commonly used to [[Script directory resolver|find the absolute path to the script directory]].
+> [!warning]
+> `BASH_SOURCE` cannot resolve [[Symbolic links|symlinks]]: the `${BASH_SOURCE[0]}` value will point to the symlink's path, not the path of the target script file.
+

@@ -1,4 +1,4 @@
-In Unix-like operating systems, a *hostname* (commonly called *short hostname*) is the label assigned to a system to identify it.
+In [[UNIX]]-like operating systems, a *hostname* (commonly called *short hostname*) is the label assigned to a system to identify it.
 
 It helps the [[kernel]] and user [[processes]] to distinguish the host system from other ones.
 

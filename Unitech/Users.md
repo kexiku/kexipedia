@@ -26,7 +26,7 @@ There are 3 types of users in Linux:
 - [[UID]] usually starts from `1000`
 
 A list of all user accounts is stored in `/etc/passwd` file, which also contains some useful information like user ID, group ID, etc.
-Despite the file name it doesn't actually store users [[Passwords|passwords]]: on modern Unix systems, they are written in `/etc/shadow`, hashed for security reasons.
+Despite the file name it doesn't actually store users [[Passwords|passwords]]: on modern [[Unix]] systems, they are written in `/etc/shadow`, hashed for security reasons.
 
 ## 👥 Management
 

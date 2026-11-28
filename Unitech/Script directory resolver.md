@@ -1,20 +1,23 @@
 ```bash
-SOURCE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+ROOT_DIR=$(dirname "$(realpath "${BASH_SOURCE[0]}")")
+
+source "$ROOT_DIR/lib/config.sh"
+source "$ROOT_DIR/lib/helpers.sh"
+# etc.
 ```
 
 ## 🔍 Details
 
 1. [[BASH_SOURCE]]
-2. [[dirname]]
-3. [[Double dash]] (`--`)
+2. [[realpath]]
+3. [[dirname]]
 4. [[Command substitution]] (`$()`)
-5. [[cd]]
-6. [[Logical operators]] (`&&`)
-7. [[pwd]]
+5. [[Logical operators]] (`&&`)
 
-> [!tip]
-> To get the script directory with symlinks resolved, use [[realpath]] command:
+> [!info]
+> There is an alternative idiom to resolve script directory:
+> 
 >```bash
->SOURCE_DIR="$(dirname -- "$(realpath -- "${BASH_SOURCE[0]}")")"
+>ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 >```
-
+> However, it's not recommended to use since it doesn't resolve [[Symbolic links|symlinks]] by default.

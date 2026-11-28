@@ -7,15 +7,18 @@ banner_y: 60.0%
 banner_icon: 🌳
 ---
 - 🌱 Basics
-	- [[Repository]]
 	- [[Git config]]
 	- [[Gitignore]]
 
 - 🪏 Usage
-	- [[Adding & commiting]]
-	- [[Branching]]
-	- [[Stashing]]
-	- [[git log]]
+	- [[Repository]]
+	- [[Git remotes]]
+	- [[Git stage]]
+	- [[Git commits]]
+	- [[Git branches]]
+	- [[Git stash]]
 
 - 🍏 Advanced
-	- [[History rewriting]]
+	- [[Git history rewriting|History rewriting]]
+	- [[Git reset]]
+	- [[Git track a specific file]]

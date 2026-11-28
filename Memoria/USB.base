@@ -11,7 +11,7 @@ views:
       - capacity
       - usage
     sort:
-      - property: file.ctime
+      - property: file.name
         direction: ASC
     imageFit: contain
     imageAspectRatio: 0.8

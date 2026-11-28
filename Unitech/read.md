@@ -2,27 +2,28 @@ The `read` command is a [[Bash]] built-in utility that reads a single line of te
 
 It splits the line into words based on the [[IFS]] variable and assigns those words to one or more variables.
 
-## 📜 Syntax
+## 📖 Usage
+
+- Display a prompt string before input:
 
 ```bash
-read [options] [names...]
+read -rp 'Continue? [Y/n] ' ans
+# '-r' stops backslashes from escaping
 ```
 
-## 📖 Options
+- Enable silent mode (perfect for hiding sensitive data):
 
-#### `-r`
+```bash
+read -srp 'User password:' password
+```
 
-- Disable backslash escaping
+- Split input to multiple variables:
 
-#### `-p`
-
-- Display a prompt string before waiting for input
-
-#### `-s`
-
-- Silent mode
-- Turns off character echoing
-- Perfect for hiding sensitive data (passwords, tokens, etc.)
+```bash
+while IFS=$'\t' read -r id name email; do
+  printf '%s: %s (%s)\n' "$id" "$name" "$email"
+done
+```
 
 
 

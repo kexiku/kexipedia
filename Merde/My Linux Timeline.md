@@ -14,17 +14,12 @@ banner_y: 9.2%
 ## 2024-06-21
 
 > [!example]- First desktop ricing
-![[Screenshot from 2024-06-21 16-32-38.webp]]
+> ![[Screenshot from 2024-06-21 16-32-38.webp]]
 
-## 2024-06-27
+## 2024-06-30
 
-> [!tip]- First tried Debian-based distro (Lubuntu)
-
-## 2024-08-29
-
-> [!note]- ...
-> 
-![[Screenshot From 2026-10-04 03-44-30.webp]]
+> [!tip]- Installed Lubuntu
+> ![[IMG_20240630_115321.webp]]
 
 ## 2024-10-21
 
@@ -35,7 +30,7 @@ banner_y: 9.2%
 ## 2024-10-28
 
 > [!abstract]- Spent whole weekend to setup Kitty
-![[Screenshot_20241028_122320.webp]]
+> ![[Screenshot_20241028_122320.webp]]
 
 ## 2024-12-01
 
@@ -45,7 +40,7 @@ banner_y: 9.2%
 ## 2025-08-07
 
 > [!hint]- Btw
-![[Screenshot From 2026-10-15 16-13-23.webp]]
+> ![[Screenshot From 2026-10-15 16-13-23.webp]]
 
 > [!quote]- Two hours later...
 > ![[Screenshot From 2026-10-14 18-44-25.webp]]

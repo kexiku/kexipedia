@@ -5,9 +5,10 @@ obsidianUIMode: preview
 banner: "[[memoria.webp]]"
 banner_icon: 💿
 ---
-###### There has never been a person in history that said “I wish I didn’t have that many backups”... Only the person that says “I wish I had a backup of this”.
+There has never been a person in history that said “I wish I didn’t have that many backups”.
+Only the person that says “I wish I had a backup of this”.
 
-© Chris Titus
+<small><i>© Chris Titus</i></small>
 
 # Clés USB
 

@@ -1,6 +1,6 @@
-In Unix-like operation systems, *IFS* (stands for *Internal Field Separator*) is a special [[shell]] environment variable used by command-line interpreters to determine how strings are split into individual words during text processing.
+*IFS* (stands for *Internal Field Separator*) is a special [[Bash]] environment variable that determines how strings are split into individual words during text processing.
 
-By default, the shell sets `IFS` to include three whitespaces:
+By default, Bash sets `IFS` to include three whitespaces:
 
 - Space (`' '`)
 - Tab (`\t`)
@@ -10,6 +10,12 @@ You can change the `IFS` value if you need to parse strings with non-standard de
 
 ```bash
 IFS=","
+```
+
+Or, you can re-assign it by excluding some strings from it:
+
+```bash
+IFS=$' \t' # Exclude new lines
 ```
 
 > [!tip]

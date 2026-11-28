@@ -65,20 +65,19 @@ True if the length of the string is non-zero:
 [[ -n ${string} ]]
 ```
 
-## ❔ Exit status expressions
+## Other expressions
 
 - True if the command was successful:
 
 ```bash
 [[ $? -eq 0 ]]
-```
+``` 
 
-- returns true if the command was not successful:
+- True if output is a terminal:
 
 ```bash
-[[ $? -gt 0 ]]
+[[ -t 1 ]]
 ```
-
 
 
 

@@ -8,9 +8,11 @@ obsidianUIMode: preview
 ---
 - 🟢 Basics
 	- [[Bash config]]
-	- [[Bash naming]]
+	- [[Variables]]
+	- [[Arrays]]
 	- [[Scripts execution]]
 	- [[Command substitution]]
+	- [[Process substitution]]
 	- [[Parameter expansion]]
 
 -  ↔️ Conditionals
@@ -26,6 +28,7 @@ obsidianUIMode: preview
 
 - 🅱️ Builints
 	- [[command]]
+	- [[cd]]
 	- [[echo]]
 	- [[export]]
 	- [[set]]
@@ -43,15 +46,17 @@ obsidianUIMode: preview
 	- [[Positional parameters]]
 	- [[Zero]] (`0`)
 	- [[Question mark]] (`?`)
+	- [[IFS]]
 	- [[BASH_SOURCE]]
 
 - 💡 Patterns
 	- [[Strict mode]]
 	- [[Root checker]]
 	- [[Script directory resolver]]
-	- [[Symlink resolver]]
 	- [[Error suppression]]
 	- [[Cleanup function]]
+	- [[Confirmation prompt]]
+	- [[Conditional colors]]
 	- [[Menu]]
 
 - 🛡️ Guards

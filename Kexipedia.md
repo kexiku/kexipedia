@@ -4,7 +4,7 @@ cssclasses:
 obsidianUIMode: preview
 banner: kexipedia.webp
 banner_icon: 🛸
-banner_y: 85%
+banner_y: 85.0%
 ---
 # 📖 Index
 

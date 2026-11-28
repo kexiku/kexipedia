@@ -3,7 +3,7 @@ When building a set of interdependent shell [[scripts]], it becomes crucial to e
 The solution is actually pretty simple:
 
 ```bash
-[[ -n "${_UTILS_LOADED:-}" ]] && return || readonly _UTILS_LOADED=1
+[[ -n "${_UTILS_LOADED:-}" ]] && return || _UTILS_LOADED=1
 ```
 
 ## 🔍 Details
@@ -11,7 +11,6 @@ The solution is actually pretty simple:
 - [[Parameter expansion]] (`:-`)
 - [[Conditional expressions]] (`-n`)
 - [[Logical operators]] (`&&`, `||`)
-- [[readonly]]
 
 
 

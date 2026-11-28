@@ -1,9 +1,8 @@
 Rewriting commit history in [[Git]] can be done with `git filter-branch` command.
 However, it is not recommended to use due to security vulnerabilities and high risk of unintended changes.
 
-Fortunately, there are fast and reliable tools for editing commits history, such as [git-filter-repo](https://github.com/newren/git-filter-repo): a lightweight Python-based utility designed specifically as a modern `git filter-branch` replacement.
-
-It allows users to rewrite commit messages, change author information, and restructure their repositories.
+[git-filter-repo](https://github.com/newren/git-filter-repo) is a fast and reliable [[Python]]-based utility officially recommended by the Git project as a modern `git filter-branch` replacement.
+It allows users to remove files from commit history, rewrite commit messages, and restructure their repositories.
 
 Unlike `git rebase` or `git commit --amend`, it never changes the `CommitDate` value unless it specified explicitly.
 
@@ -14,29 +13,20 @@ Unlike `git rebase` or `git commit --amend`, it never changes the `CommitDate` v
 
 ## 🛠️ Installation
 
-Download `git-filter-repo` with your [package manager](https://github.com/newren/git-filter-repo/blob/main/INSTALL.md#installation-via-package-manager) or place the [Python script](https://github.com/newren/git-filter-repo/blob/main/git-filter-repo) directly to your [[PATH|$PATH]] to run it without installation.
+Download `git-filter-repo` with your [package manager](https://github.com/newren/git-filter-repo/blob/main/INSTALL.md#installation-via-package-manager) or put the [Python script](https://github.com/newren/git-filter-repo/blob/main/git-filter-repo) anywhere in your [[PATH|$PATH]] to run it without installation.
 
 ## 🪶 Usage
 
-> [!note]
-> `git filter-repo` can be run on cloned repos only.
+> [!info]
+> `git filter-repo` can be run on freshly cloned repositories only.
+> 
+> To avoid failing the fresh clone safety check, It's recommended to clone local repositories with `--no-local` flag:
+> 
+> ```bash
+> git clone --no-local repo cloned-repo 
+> ```
 
-Since `git-filter-repo` removes remotes as a safety measure, you might need to set a remote URL before pushing:
-
-```bash
-git remote set-url origin https://github.com/your-name/your-repo.git
-git push --force --all
-git push --force --tags
-```
-
-- Limit history rewriting to the specified refs (commits):
-
-```bash
-git-filter-repo --refs <COMMIT_HASH>^..HEAD
-```
-
-
-- Changing author information:
+- Change author information:
 
 ```bash
 # In ./mailmap:
@@ -44,6 +34,12 @@ git-filter-repo --refs <COMMIT_HASH>^..HEAD
 New Name <new@email.com> Old Name <old3@email.com>
 
 git-filter-repo --mailmap ./mailmap
+```
+
+- Limit history rewriting to the specified commit range:
+
+```bash
+git-filter-repo --refs <commit_hash>^..HEAD
 ```
 
 - Remove a single file from history:
@@ -68,11 +64,11 @@ git-filter-repo --invert-paths --paths-from-file files-to-remove.txt
 ```bash
 # In ./remove.txt:
 SOME_SECRET_KEY==>PUBLIC_KEY
+# If you leave the right side of '==>' empty,
+# it defaults to replacing the text with '***REMOVED***'
 
 git-filter-repo --replace-text remove.txt
 ```
-
-If you leave the right side of `==>` empty, it defaults to replacing the text with `***REMOVED***`.
 
 - Splitting repo to multiple repositories:
 
@@ -85,6 +81,13 @@ git-filter-repo --subdirectory-filter new_project/
 ```bash
 git-filter-repo -all
 ```
+
+> [!tip]
+> Since `git-filter-repo` removes remotes as a safety measure, you might need to set a [[Git remotes|remote]] URL before pushing:
+> 
+> ```bash
+> git remote set-url origin https://github.com/your-name/your-repo.git
+> ```
 
 
 

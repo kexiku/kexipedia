@@ -13,6 +13,7 @@ banner_icon: 🚧
 	- [[IP address]]
 	- [[Hostname]]
 		- [[FQDN]]
+	- [[HTTP status codes]]
 
 - 📑 Layers
 	- [[Application layer]]

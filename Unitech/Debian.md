@@ -90,14 +90,6 @@ managed=true # make sure it set to 'true'
 12. Reboot
 13. Enjoy your system ❤️
 
-## 💡 Bonus steps:
-
-1. Install additional packages:
-
-```bash
-sudo apt install eza fonts-noto freefilesync gh git gparted gpg gnome-shell-extension-manager gnome-tweaks imagemagick mpd mpv mtools pipx python3-pip python3-venv rsync seahorse sqlite3 stow ufw unifont vim wget yt-dlp zsh zsh-syntax-highlighting -y
-```
-
 
 
 

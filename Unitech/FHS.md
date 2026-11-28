@@ -1,4 +1,4 @@
-The *Linux Filesystem Hierarchy Standard (FHS)* defines the directory structure in Unix-like operating systems.
+The *Linux Filesystem Hierarchy Standard (FHS)* defines the directory structure in [[Unix]]-like operating systems.
 It is maintained by the [Linux Foundation](https://www.linuxfoundation.org/).
 
 ## 🗄️ `/` (root)

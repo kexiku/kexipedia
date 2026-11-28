@@ -17,7 +17,7 @@ banner_y: 22.0%
 	- [[Network]] ✦
 
 - 🧪 Platforms
-	- [[Unix]]
+	- [[UNIX]]
 		- [[Unix philosophy]]
 	- [[Linux]]
 		- [[Debian]] ✦
@@ -140,7 +140,6 @@ banner_y: 22.0%
 	- [[Shebang]]
 	- [[Exit status]]
 	- [[Regular expressions]]
-	- [[IFS]]
 
 - 🪦 Shells
 	- [[Bash]] ✦
@@ -160,3 +159,4 @@ banner_y: 22.0%
 	- [[basename]]
 	- [[realpath]]
 	- [[readlink]]
+	- [[jq]]

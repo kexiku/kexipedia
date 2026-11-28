@@ -1,6 +1,6 @@
 A *command substitution* in [[Bash]] is a mechanism that replaces a command with its [[Standard streams|standard output]].
 
-## Examples
+## 💲 Usage
 
 - Assign a current directory path to a variable:
 

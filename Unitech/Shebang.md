@@ -1,4 +1,4 @@
-A *shebang* is a character sequence (`#!`) placed on the very first line of [[Unix]]-like [[scripts]] that tells the [[kernel]] which interpreter to use for executing the file.
+A *shebang* is a character sequence (`#!`) placed on the very first line of [[UNIX]]-like [[scripts]] that tells the [[kernel]] which interpreter to use for executing the file.
 
 It ensures script portability and allows scripts to be run as executables without explicitly calling the interpreter.
 

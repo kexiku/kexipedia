@@ -1,6 +1,6 @@
 *XDG Base Directory Specification* defines a range of standard [[environment variables]] where user-specific files should be found.
 
-Many UNIX tools and applications utilize these variables by default.
+Many [[UNIX]] tools and applications utilize these variables by default.
 
 ## 📂 User directories
 
