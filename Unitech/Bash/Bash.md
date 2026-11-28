@@ -7,9 +7,9 @@ banner_y: 60.0%
 obsidianUIMode: preview
 ---
 - 🟢 Basics
-	- [[Bash config]]
-	- [[Variables]]
-	- [[Arrays]]
+	- [[Unitech/Bash/Config|Config]]
+	- [[Unitech/Bash/Variables|Variables]]
+	- [[Unitech/Bash/Arrays|Arrays]]
 	- [[Scripts execution]]
 	- [[Command substitution]]
 	- [[Process substitution]]

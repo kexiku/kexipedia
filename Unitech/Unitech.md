@@ -14,19 +14,24 @@ banner_y: 22.0%
 	- [[Von Neumann architecture]]
 
 - 🔬 Web
-	- [[Network]] ✦
+	- [[Unitech/Network/Network|Network]] ✦
+	- [[JavaScript]] ✦
+	- [[HTML]]
+	- [[CSS]]
 
 - 🧪 Platforms
 	- [[UNIX]]
 		- [[Unix philosophy]]
 	- [[Linux]]
-		- [[Debian]] ✦
-	- [[Windows]] ✦
+		- [[Unitech/Debian/Debian|Debian]] ✦
+	- [[Unitech/Windows/Windows|Windows]] ✦
 
 - ⚖️ Standards
 	- [[POSIX]]
 	- [[XDG]]
 		- [[XDG Base Directory|Base Directory]]
+	- [[GNU]]
+		- [[Coreutils|Core Utilities]] ✦
 	- [[FHS]]
 
 # 🔮 Systema
@@ -74,11 +79,6 @@ banner_y: 22.0%
 	- [[NTFS]]
 	- [[ISO9660]]
 
-- 🪽 Tools
-	- [[dd]]
-	- [[df]]
-	- [[du]]
-
 - ⚱️ Databases
 	- [[MongoDB]]
 	- [[SQL]]
@@ -90,6 +90,7 @@ banner_y: 22.0%
 		- [[Salting]]
 	- [[Keyrings]]
 	- [[Firewall]]
+		- [[ufw]]
 
 - 👑 Access
 	- [[Users]] | [[Groups]]
@@ -98,7 +99,6 @@ banner_y: 22.0%
 	- [[sudo]]
 
 - 🛡️ Tools
-	- [[ufw]]
 	- [[GnuPG]]
 		- [[Ownertrust]]
 		- [[dirmngr]]
@@ -111,7 +111,7 @@ banner_y: 22.0%
 	- [[Gnome]]
 
 - 🎭 Multimédia
-	- [[Audio]] ✦
+	- [[Unitech/Audio/Audio|Audio]] ✦
 	- [[Video]]
 
 - 🎀 Software
@@ -119,8 +119,9 @@ banner_y: 22.0%
 	- [[Flatpak]]
 
 - 🎈 Dev
-	- [[Git]] ✦
+	- [[Unitech/Git/Git|Git]] ✦
 	- [[VS Code]]
+	- [[jq]]
 
 # 🦇 Terminal
 
@@ -140,23 +141,10 @@ banner_y: 22.0%
 	- [[Shebang]]
 	- [[Exit status]]
 	- [[Regular expressions]]
+	- [[sed]]
 
 - 🪦 Shells
-	- [[Bash]] ✦
-	- [[Zsh]] ✦
+	- [[Unitech/Bash/Bash|Bash]] ✦
+	- [[Unitech/Zsh/Zsh|Zsh]] ✦
 	- [[Fish]]
-
-- 🥀 Utils
-	- [[cd]]
-	- [[pwd]]
-	- [[env]]
-	- [[cat]]
-	- [[cut]]
-	- [[sed]]
-	- [[mktemp]]
-	- [[dircolors]]
-	- [[dirname]]
-	- [[basename]]
-	- [[realpath]]
-	- [[readlink]]
-	- [[jq]]
+	

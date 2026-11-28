@@ -83,7 +83,7 @@ git-filter-repo -all
 ```
 
 > [!tip]
-> Since `git-filter-repo` removes remotes as a safety measure, you might need to set a [[Git remotes|remote]] URL before pushing:
+> Since `git-filter-repo` removes remotes as a safety measure, you might need to set a [[Remotes|remote]] URL before pushing:
 > 
 > ```bash
 > git remote set-url origin https://github.com/your-name/your-repo.git

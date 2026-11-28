@@ -31,5 +31,5 @@ done
 ## 🔍 Details
 
 1. [[select]]
-2. [[Arrays]]
+2. [[Unitech/Bash/Arrays|Arrays]]
 3. [[case]]

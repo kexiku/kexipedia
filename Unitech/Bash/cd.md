@@ -1,13 +1,19 @@
-`cd` (stands for *change directory*) is a shell builtin that changes the current working directory.
+`cd` (stands for *change directory*) is a [[Bash]] shell builtin that changes the current working directory.
 
 It's one of the most basic and frequently used commands in [[Linux]] and [[UNIX]]-like operating systems.
 
 ## 📁 Usage
 
-- Change directory (do not follow [[symbolic links]]): 
+- Change directory:
 
 ```bash
-cd /bin # Goes to /usr/bin
+cd /bin # Goes to /bin
+```
+
+- Change directory (do not follow [[symbolic links]]):
+
+```bash
+cd -P /bin # Goes to /usr/bin
 ```
 
 - Change back to the previous working directory:

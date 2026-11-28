@@ -6,7 +6,7 @@ It displays a numbered list of options and prompts user to make a selection.
 
 In most cases, `select` is used in conjunction with a [[case]] statement and the special `PS3` variable to customize the prompt.
 
-Options for `select` are typically stored in [[arrays]], but can also be a series of string variables or a single string with space-separated words:
+Options for `select` are typically stored in [[Unitech/Bash/Arrays|arrays]], but can also be a series of string variables or a single string with space-separated words:
 
 ```bash
 select ITEM in [...OPTIONS]

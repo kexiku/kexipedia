@@ -49,8 +49,8 @@ gpg --import key-DA87E80D6294BE9B.txt
 gpg --list-keys # check the result
 ```
 
-4. [[GnuPG#🔐 Usage|Verify]] the checksum file's signature
-5. [[Checksums#☑️ Usage|Verify]] the ISO integrity
+4. [[GnuPG|Verify]] the checksum file's signature
+5. [[Checksums|Verify]] the ISO integrity
 6. [[dd|Create]] the installation media
 7. Boot from the media and follow the installer steps
 8. On the "Partition disks" menu, make sure to create all the required partitions properly

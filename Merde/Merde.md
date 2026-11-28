@@ -10,8 +10,6 @@ banner_icon: 🧻
 	- [[Yarr]]
 
 - 👁️‍🗨️ Informatique
-	- [[JavaScript]]
-	- [[CSS]]
 	- [[Markdown]]
 	- [[yt-dlp]]
 	- [[My Linux Timeline]]

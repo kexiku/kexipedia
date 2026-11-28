@@ -2,7 +2,7 @@ A *shebang* is a character sequence (`#!`) placed on the very first line of [[UN
 
 It ensures script portability and allows scripts to be run as executables without explicitly calling the interpreter.
 
-Examples of shebangs include `#!/bin/bash` for [[Bash]] or `#!/usr/bin/env python3` for [[Python]].
+Examples of shebangs include `#!/bin/bash` for [[Unitech/Bash/Bash|Bash]] or `#!/usr/bin/env python3` for [[Python]].
 
 ## 📜 Syntax
 
@@ -17,7 +17,7 @@ For system-critical scripts running with elevated privileges, the first option i
 > [!info]
 > Shebang only works when the file is *executed*.
 >
-> If the script meant to be [[source|sourced]], the kernel cannot choose the interpreter to run it because no new process is started.
+> If the script meant to be sourced, the kernel cannot choose the interpreter to run it because no new process is started.
 
 
 
