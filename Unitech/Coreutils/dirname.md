@@ -1,6 +1,6 @@
-A `dirname` command in [[Linux]] extracts the directory portion from a file path.
+Extract the directory portion from a file path.
 
-## ✂️ Usage
+## 📁 Usage
 
 ```bash
 dirname /usr/bin/file # Returns '/usr/bin'

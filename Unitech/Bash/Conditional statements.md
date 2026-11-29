@@ -1,20 +1,18 @@
-Very often, we want to run a certain command only if a certain *condition* is met.
+Very often there is a need to run a command only if a certain *condition* is met.
 
-For example, we might want to run the command `cp source.txt destination.txt` if, and only if, `source.txt` exists.
+For example, you might want to run `cp source.txt destination.txt` only if `source.txt` exists.
 
-In [[bash]], we can do that like this:
+In [[Bash]], you can do that like this:
 
 ```bash
-if [[ -e source.txt ]] then
+if [[ -e source.txt ]]; then
   cp source.txt destination.txt
 fi
 ```
 
-The construction `[[ CONDITION ]]` contains a test [[conditional expressions|conditional expression]] which returns an [[exit status]] of zero (*success*) if `CONDITION` is true, and a non-zero exit status (*failure*) if `CONDITION` is false.
+The `[[ CONDITION ]]` contains a test [[conditional expressions|conditional expression]] which returns an [[exit status]] of zero if `CONDITION` is true, and a non-zero exit status otherwise.
 
-In our case, `CONDITION` is `-e source.txt`, which is true if and only if there exists a file named `source.txt`.
-
-If we want to use an arbitrary command status as a conditional, we need to add a semicolon after the command to demarcate it from the `then`:
+You can use an arbitrary command status as a conditional as well:
 
 ```bash
 if grep -q needle haystack.txt; then

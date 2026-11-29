@@ -1,3 +1,5 @@
+Convert and copy a file.
+
 ## 💿 Usage
 
 - Burn image to a USB drive:

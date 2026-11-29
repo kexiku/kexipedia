@@ -6,9 +6,9 @@ The `shift` command is a [[Bash]] builtin that removes the first [[Positional pa
 
 It's useful for argument iterations when multiple "option"-"value" pairs need to be processed.
 
-## 🛹 Usage
+## ⬅️ Usage
 
-The `shift` command is useful for processing arguments one at a time:
+Process arguments one at a time:
 
 ```bash
 while [ $# -gt 0 ]; do

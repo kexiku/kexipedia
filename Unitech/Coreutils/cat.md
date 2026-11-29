@@ -1,9 +1,4 @@
-The `cat` (*concatenate*) command in [[Linux]] is a core utility used to view, create, and combine file contents directly from the terminal.
-
-It allows users to perform simple operations with file content without opening a text editor.
-
-> [!tip]
-> To view a file content in reversed order, use the **`tac`** command
+Concatenate files and print on the [[Standard streams|standard output]].
 
 ## 🐈 Usage
 
@@ -13,11 +8,12 @@ It allows users to perform simple operations with file content without opening a
 cat file_name
 ```
 
-## 📝 Heredoc
+> [!tip]
+> To view a file content in reversed order, use the **`tac`** command
 
-The *heredoc* (short for "*here document*") is a handy way to pass multiline blocks of text directly into a command or a file without using multiple `echo` statements.
+## 🐈‍⬛ Heredoc
 
-- Syntax:
+The *heredoc* (short for "*here document*") is a handy way to pass multiline blocks of text directly into a command or a file without using multiple `echo` statements:
 
 ```bash
 cat <<EOF

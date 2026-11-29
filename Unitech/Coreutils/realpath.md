@@ -1,6 +1,4 @@
-The `realpath` command in [[Linux]] converts each filename argument to an absolute pathname.
-
-It can be treat as a modern, feature-rich alternative to [[readlink]] command.
+Convert each filename argument to an absolute pathname.
 
 By default, `realpath` expands all [[symbolic links]] and resolves redundant path elements like `.` and `..`.
 

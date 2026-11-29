@@ -6,64 +6,86 @@ banner_icon: 💲
 banner_y: 60.0%
 obsidianUIMode: preview
 ---
-- 🟢 Basics
+- ⚙️ Setup
 	- [[Unitech/Bash/Config|Config]]
-	- [[Unitech/Bash/Variables|Variables]]
-	- [[Unitech/Bash/Arrays|Arrays]]
-	- [[Scripts execution]]
+	- [[set]]
+
+- 🟢 Basics
+	- [[Parameter expansion]]
+	- [[Loops]]
+		- [[for]]
+		- [[while]]
+		- [[until]]
+		- [[select]]
+	- [[Unitech/Bash/Functions|Functions]]
+
+- 🫙 Context
+	- [[Subshells]]
 	- [[Command substitution]]
 	- [[Process substitution]]
-	- [[Parameter expansion]]
+
+- 🗃️ Data structures
+	- [[Variables]]
+		- [[export]]
+		- [[unset]]
+		- [[readonly]]
+	- [[Unitech/Bash/Arrays|Arrays]]
+		- [[mapfile]]
 
 -  ↔️ Conditionals
+	- [[Conditional execution]]
 	- [[Conditional statements]]
 		- [[if]]
 		- [[case]]
 	- [[Conditional expressions]]
+	- [[Comparison operators]]
 
 - 🔣 Operators
 	- [[Logical operators]]
-	- [[Comparison operators]]
 	- [[Double dash]] (`--`)
-
-- 🅱️ Builints
-	- [[command]]
-	- [[cd]]
-	- [[echo]]
-	- [[export]]
-	- [[set]]
-	- [[unset]]
-	- [[read]]
-	- [[printf]]
-	- [[shift]]
-	- [[readonly]]
-	- [[source]]
-	- [[trap]]
-	- [[select]]
-	- [[exit]]
 
 - 🔤 Variables
 	- [[Positional parameters]]
+		- [[shift]]
 	- [[Zero]] (`0`)
 	- [[Question mark]] (`?`)
 	- [[IFS]]
 	- [[BASH_SOURCE]]
 
-- 💡 Patterns
+- 📍 Navigation
+	- [[cd]]
+	- [[pwd]]
+
+- 🔙 I/O
+	- [[read]]
+	- [[echo]]
+	- [[printf]]
+
+- 🔀 Script flow
+	- [[Script execution]]
+		- [[source]]
+	- [[trap]]
+	- [[exit]]
+
+## 📜 Patterns
+
+- 🌹 Constants
+	- [[Conditional colors]]
+
+- ⚔️ Idioms
 	- [[Strict mode]]
 	- [[Root checker]]
+	- [[Command checker]]
 	- [[Script directory resolver]]
 	- [[Error suppression]]
 	- [[Cleanup function]]
 	- [[Confirmation prompt]]
-	- [[Conditional colors]]
-	- [[Menu]]
 
 - 🛡️ Guards
 	- [[Include guard]]
 	- [[Missing source guard]]
 
-## ⌨️ Hotkeys
+## 🔥 Hotkeys
 
 ![[moving_cli(1) 1.png]]
 

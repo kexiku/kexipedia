@@ -83,7 +83,7 @@ banner_y: 22.0%
 	- [[MongoDB]]
 	- [[SQL]]
 
-# ⚔️ Securitas
+# 👑 Securitas
 
 - 🏰 Basics
 	- [[Passwords]]
@@ -92,10 +92,10 @@ banner_y: 22.0%
 	- [[Firewall]]
 		- [[ufw]]
 
-- 👑 Access
+- 🗝️ Access
 	- [[Users]] | [[Groups]]
 		- [[UID]]
-	- [[Permissions]]
+	- [[File permissions]]
 	- [[sudo]]
 
 - 🛡️ Tools
@@ -121,7 +121,6 @@ banner_y: 22.0%
 - 🎈 Dev
 	- [[Unitech/Git/Git|Git]] ✦
 	- [[VS Code]]
-	- [[jq]]
 
 # 🦇 Terminal
 
@@ -130,21 +129,22 @@ banner_y: 22.0%
 	- [[Shell]]
 		- [[Shell types]]
 
+- 🪦 Shells
+	- [[Unitech/Bash/Bash|Bash]] ✦
+	- [[Unitech/Zsh/Zsh|Zsh]] ✦
+	- [[Fish]]
+
 - ⚰️ I/O
 	- [[Standard streams]]
 	- [[Pipelines]]
 	- [[Redirection]]
-	- [[tee]]
 	
 - 🪶 Scripting
 	- [[Scripts]]
 	- [[Shebang]]
 	- [[Exit status]]
 	- [[Regular expressions]]
-	- [[sed]]
 
-- 🪦 Shells
-	- [[Unitech/Bash/Bash|Bash]] ✦
-	- [[Unitech/Zsh/Zsh|Zsh]] ✦
-	- [[Fish]]
-	
+- 🍷 Utils
+	- [[sed]]
+	- [[jq]]	

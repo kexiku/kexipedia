@@ -12,11 +12,10 @@ Currently, coreutils contais over 100 command-line tools for file, text, and she
 
 ---
 
-- 🐟 Files & Dirs
+- 🐟 File management
 	- [[cp]]
 	- [[mv]]
-	- [[rm]]
-		- [[rmdir]]
+	- [[rm]] | [[rmdir]]
 	- [[mkdir]]
 	- [[mktemp]]
 	- [[touch]]
@@ -26,8 +25,7 @@ Currently, coreutils contais over 100 command-line tools for file, text, and she
 	- [[readlink]]
 
 - 🪼 Info
-	- [[ls]]
-		- [[dircolors]]
+	- [[ls]] ([[dircolors]])
 	- [[stat]]
 
 - 🐡 Paths
@@ -41,6 +39,7 @@ Currently, coreutils contais over 100 command-line tools for file, text, and she
 	- [[cut]]
 	- [[sort]]
 	- [[nl]]
+	- [[tee]]
 
 - 🦐 Permissions
 	- [[chmod]]
@@ -58,6 +57,7 @@ Currently, coreutils contais over 100 command-line tools for file, text, and she
 	- [[Unitech/Coreutils/users|users]]
 	- [[date]]
 	- [[env]]
+	- [[sleep]]
 
 ---
 

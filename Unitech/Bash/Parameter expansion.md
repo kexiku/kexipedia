@@ -18,55 +18,55 @@ ${var:−default}
 ${var:=default}
 ```
 
-- Exits script with `error_msg` if `$var` is unset or empty:
+- Exit script with `error_msg` if `$var` is unset or empty:
 
 ```bash
 ${var:?error_msg}
 ```
 
-- Returns the number of characters in the string:
+- Return the number of characters in the string:
 
 ```bash
 ${#var}
 ```
 
-- Deletes the *shortest* match of a `pattern` from the *left* side:
+- Delete the *shortest* match of a `pattern` from the *left* side:
 
 ```bash
 ${var#pattern}
 ```
 
-- Deletes the *longest* match of a `pattern` from the *left* side:
+- Delete the *longest* match of a `pattern` from the *left* side:
 
 ```bash
 ${var##pattern}
 ```
 
-- Deletes the *shortest* match of a `pattern` from the *right* side:
+- Delete the *shortest* match of a `pattern` from the *right* side:
 
 ```bash
 ${var%pattern}
 ```
 
-- Deletes the *longest* match of a `pattern` from the *right* side:
+- Delete the *longest* match of a `pattern` from the *right* side:
 
 ```bash
 ${var%%pattern}
 ```
 
-- Replaces the first occurrence of `pattern` with `replacement`:
+- Replace the first occurrence of `pattern` with `replacement`:
 
 ```bash
 ${var/pattern/replacement}
 ```
 
-- Replaces *every* occurrence of `pattern` with `replacement`:
+- Replace *every* occurrence of `pattern` with `replacement`:
 
 ```bash
 ${var//pattern/replacement}
 ```
 
-- Converts the entire string to uppercase/lowercase:
+- Convert the entire string to uppercase/lowercase:
 
 ```bash
 ${var^^} # Uppercase

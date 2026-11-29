@@ -1,4 +1,4 @@
-## ❔ Conditional expressions
+## Conditional expressions (`[[`)
 
 - `-eq`: Equal to
 - `-ne`: Not equal to
@@ -7,7 +7,7 @@
 - `-gt`: Greater than
 - `-ge`: Greater than or equal to
 
-## 🔢 Arithmetic evaluation
+## Arithmetic evaluation (`[`)
 
 - `==`: Equal to
 - `!=`: Not equal to

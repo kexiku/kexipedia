@@ -12,7 +12,7 @@ bash script.sh
 sh script.sh
 ```
 
-3. Running a script as an executable:
+3. Running a script as an executable (requires [[shebang]]):
 
 ```bash
 # Set execution permission

@@ -1,18 +1,24 @@
-The `cut` command in [[Linux]] is used to cut a specific part of a file and print it to the [[Standard streams|standard output]] without changing the actual file.
+Cut a specific part of a file and print it to the [[Standard streams|standard output]].
 
 ## ✂️ Usage
 
-### `-d`
+- Set the field delimiter (default is tab):
 
-- Set the field delimiter (default is tab)
+```bash
+cut -d '\t'
+```
 
-### `-f <field>`
+- Select a specific field to extract:
 
-- Specifies which fields to extract (e.g., `-f 2` for the second field)
+```bash
+cut -d ':' -f 1 /etc/passwd # Outputs a list of usernames
+```
 
-### `-c`
+- Cut specific characters or character ranges:
 
-- Cuts specific characters or character ranges
+```bash
+cut -c 1-5 file.txt
+```
 
 
 

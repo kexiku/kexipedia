@@ -4,11 +4,18 @@ It splits the line into words based on the [[IFS]] variable and assigns those wo
 
 ## 📖 Usage
 
-- Display a prompt string before input:
+- Read from standard input (don't escape backslashes):
 
 ```bash
-read -rp 'Continue? [Y/n] ' ans
-# '-r' stops backslashes from escaping
+echo "What is your name?"
+read -r name
+echo "Hello, ${name}!"
+```
+
+- Display a prompt string:
+
+```bash
+read -rp 'Continue? [Y/n] ' ans 
 ```
 
 - Enable silent mode (perfect for hiding sensitive data):

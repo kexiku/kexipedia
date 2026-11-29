@@ -1,4 +1,4 @@
-The [[Linux]] `readlink` command displays the path of a target file or directory that a [[symbolic links|symbolic link]] points to.
+Display the path of a target file or directory that a [[symbolic links|symbolic link]] points to.
 
 ## 🔗 Usage
 

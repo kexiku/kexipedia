@@ -11,7 +11,7 @@ The default path for GnuPG home directory is `~/.gnupg`.
 
 GnuPG checks `~/.gnupg/gpg.conf` for user's configuration.
 
-The file doesn't exist by default: to use it, you must create it and set its [[permissions]] to `600`
+The file doesn't exist by default: to use it, you must create it and set its [[File permissions|permissions]] to `600`
 
 The config file supports any GnuPG command line options.
 

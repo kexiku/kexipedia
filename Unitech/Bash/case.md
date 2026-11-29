@@ -1,6 +1,6 @@
 The [[Bash]] `case` statement is a powerful [[Conditional statements|conditional]] control structure used to compare a single value against multiple patterns.
 
-It is a cleaner, more readable alternative to complex `if/elif/else` [[if|chains]]
+It is a cleaner, more readable alternative to complex `if/elif/else` chains.
 
 ## 📜 Syntax
 

@@ -5,7 +5,7 @@ When a script is run using `source`, any variables created or modified by the sc
 In other words, no new [[processes]] are launched when sourced script is executed.
 This makes sourcing a perfect choice for defining functions or variables that should be accessible throughout the script.
 
-Unlike other [[Scripts execution|script execution]] methods, sourcing doesn't require a [[shebang]] or executable [[permissions]].
+Unlike other [[script execution]] methods, sourcing doesn't require a [[shebang]] or executable [[File permissions|permissions]].
 
 Variables set by a sourced file are visible in the calling script, but the child scripts only see them if they’re [[export|exported]].
 

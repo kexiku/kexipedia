@@ -7,22 +7,13 @@ To enhance the `ls` readability, you can colorize the output using the `dircolor
 - To generate a default configuration file, run:
 
 ```bash
-dircolors -p > ~/.dircolors
-dircolors -b > ~/.dircolors # For bash-style config
+dircolors -b > ~/.dircolors
 ```
 
 - To apply changes:
 
 ```bash
 $ eval $(dircolors ~/.dircolors)
-```
-
-## 🎨 Usage
-
-- See the current configuration:
-
-```bash
-dircolors
 ```
 
 

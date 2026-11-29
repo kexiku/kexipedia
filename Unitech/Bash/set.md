@@ -1,6 +1,6 @@
 The `set` command is a [[Bash]] builtin used for controlling the behavior of the script.
 
-It allows to modify [[shell]] options, configure environmental attributes, and handle positional parameters.
+It allows to modify shell options, configure environmental attributes, and handle [[positional parameters]].
 
 ## 📑 Options
 

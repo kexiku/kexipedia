@@ -1,8 +1,8 @@
-A *command substitution* in [[Bash]] is a mechanism that replaces a command with its [[Standard streams|standard output]].
+A *command substitution* (`$()`) is a [[Bash]] mechanism that executes a command in a [[Subshells|subshell]] and replaces it with its [[Standard streams|standard output]].
 
-## 💲 Usage
+## 👟 Usage
 
-- Assign a current directory path to a variable:
+- Assign a [[pwd|current directory path]] to a variable:
 
 ```bash
 current_dir=$(pwd)
@@ -13,3 +13,12 @@ current_dir=$(pwd)
 ```bash
 chsh -s $(which bash)
 ```
+
+
+
+
+
+---
+
+<small>Sources:</small>
+<small>• https://www.gnu.org/software/bash/manual/html_node/Command-Substitution.html</small>

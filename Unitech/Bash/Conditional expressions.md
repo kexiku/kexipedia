@@ -1,83 +1,39 @@
-Conditional expressions in [[Bash]] are used by the `[[` compound command and the `[`builtin command to test file attributes and evaluate conditions, returning an [[exit status]] of `0` for true and non-zero for false.
+*Conditional expressions* in [[Bash]] are used in [[conditional statements]] to test file attributes and evaluate conditions, returning an [[exit status]] of `0` for true and a non-zero exit status for false.
 
-## 📄 File expressions
-
-- True if file exists:
+## 📄 File checks
 
 ```bash
-[[ -e ${file} ]]
+[[ -f ${file} ]] # File exists
+[[ -d ${file} ]] # Directory exists
+[[ -e ${file} ]] # File/Directory exists
+
+[[ -L ${file} ]] # Symlink exists
+
+[[ -s ${file} ]] # File not empty
+```
+
+## 🔐 Permission checks
+
+```bash
+[[ -r ${file} ]] # File is readable
+[[ -w ${file} ]] # File is writeable
+[[ -x ${file} ]] # File is executable
+```
+
+## 📝 String checks
+
+```bash
+[[ -z ${string} ]] # String is empty (length is zero)
+[[ -n ${string} ]] # String is not empty
 ```
 
 > [!warning]
-> While `-a` and `-e` are equivalent in Bash, it's strongly recommended to always use `-e` instead of `-a`.
+> While `-a` and `-e` are equivalent in Bash, it's strongly recommended to always use `-e` instead of `-a` to check the file's existence.
 > 
 > The `-a` option has been deprecated and can cause syntax confusion, as it also serves as the logical "AND" operator inside single brackets (`[ ... ]`).
 > 
-> `-e` complies with [[POSIX]] standards, making your scripts significantly more portable across different shells.
+> `-e` complies with [[POSIX]] standards as well, making your scripts significantly more portable across different shells.
 
-- True if file exists and is a directory file:
-
-```bash
-[[ -d ${file} ]]
-```
-
-- True if file exists and is a regular file:
-
-```bash
-[[ -f ${file} ]]
-```
-
-- True if file exists and is a symbolic link:
-
-```bash
-[[ -L ${file} ]]
-```
-
-- True if file exists and not empty:
-
-```bash
-[[ -s ${file} ]]
-```
-
-- True if file exists and is readable/writable/executable:
-
-```bash
-[[ -[rwx] ${file} ]]
-```
-
-- True if file exists and is a symbolic link.
-
-```bash
-[[ -L ${file} ]]
-```
-
-## 📝 String expressions
-
-True if the length of the string is zero:
-
-```bash
-[[ -z ${string} ]]
-```
-
-True if the length of the string is non-zero:
-
-```bash
-[[ -n ${string} ]]
-```
-
-## Other expressions
-
-- True if the command was successful:
-
-```bash
-[[ $? -eq 0 ]]
-``` 
-
-- True if output is a terminal:
-
-```bash
-[[ -t 1 ]]
-```
 
 
 
